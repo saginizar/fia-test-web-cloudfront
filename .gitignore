@@ -1,5 +1,0 @@
-# FIA — keep the owner read key and temp files out of git
-Intelligent-Feedback-Agent-FIA/fia.owner.local.json
-Intelligent-Feedback-Agent-FIA/owner/
-*/fia.owner.local.json
-fia-payload.json
